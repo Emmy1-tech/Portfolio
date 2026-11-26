@@ -4,7 +4,7 @@ A responsive, static portfolio website for showcasing software projects, technic
 
 **Live site:** https://emmy1-tech.github.io/Portfolio/  
 **GitHub profile:** https://github.com/Emmy1-tech  
-**Featured project:** [CloudPulse](https://github.com/Emmy1-tech/CloudPulse)
+**Featured project:** [AI Career Co-Pilot](https://github.com/Emmy1-tech/ai-career-copilot) · [Live demo](https://ai-career-copilot-emmy.onrender.com)
 
 > The site is intentionally honest about project status. CloudPulse is in development, and the ideas listed on the site are planned projects—not completed products. Skills listed are technologies being practised, not claims of expert proficiency.
 
@@ -44,6 +44,10 @@ Expected project-site URL: https://emmy1-tech.github.io/Portfolio/
 If the page returns a 404, confirm the Pages source and check the latest deployment under the repository's **Actions** tab. A successful workflow is useful evidence, but the final URL still needs to be opened and tested.
 
 ## Current project status
+
+### AI Career Co-Pilot — live portfolio demo
+
+A full-stack career workspace for resume feedback, job-description matching, application tracking, and interview practice. The hosted demo is available at [ai-career-copilot-emmy.onrender.com](https://ai-career-copilot-emmy.onrender.com). It has no sign-in or per-user data isolation, and its hosted JSON storage is not durable; do not enter real resumes or sensitive information. See the [source repository](https://github.com/Emmy1-tech/ai-career-copilot) for setup, tests, and current limitations.
 
 ### CloudPulse — in development
 
